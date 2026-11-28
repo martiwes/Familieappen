@@ -1,8 +1,8 @@
 {
  "place": "Stavanger",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-11-28T19:29:35Z",
- "updated": "2026-11-28T21:02:27+01:00",
+ "modelUpdated": "2026-11-28T20:28:08Z",
+ "updated": "2026-11-28T22:06:54+01:00",
  "current": {
   "temp": 3.8,
   "cond": "cloudy"
@@ -10,8 +10,8 @@
  "days": [
   {
    "date": "2026-11-28",
-   "hi": 3.9,
-   "lo": 3.8,
+   "hi": 3.8,
+   "lo": 3.7,
    "mm": 0.0,
    "pop": 2,
    "ptype": null,
@@ -19,9 +19,9 @@
    "parts": [
     {
      "p": "kveld",
-     "cond": "cloudy",
-     "ptype": null,
-     "t": 3.9,
+     "cond": "rain",
+     "ptype": "rain",
+     "t": 3.8,
      "mm": 0.0
     }
    ]
@@ -39,7 +39,7 @@
      "p": "natt",
      "cond": "rain",
      "ptype": "rain",
-     "t": 4.3,
+     "t": 4.2,
      "mm": 0.7
     },
     {
@@ -85,7 +85,7 @@
      "p": "morgen",
      "cond": "partly_cloudy",
      "ptype": null,
-     "t": 7.5,
+     "t": 7.4,
      "mm": 0.0
     },
     {

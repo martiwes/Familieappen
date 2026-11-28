@@ -1,10 +1,10 @@
 {
  "place": "Laget, Tvedestrand",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-11-28T19:29:35Z",
- "updated": "2026-11-28T21:02:33+01:00",
+ "modelUpdated": "2026-11-28T20:28:12Z",
+ "updated": "2026-11-28T22:07:00+01:00",
  "current": {
-  "temp": 2.6,
+  "temp": 2.7,
   "cond": "cloudy"
  },
  "days": [
