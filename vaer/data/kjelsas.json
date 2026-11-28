@@ -1,0 +1,93 @@
+{
+ "place": "Kjelsås",
+ "source": "Yr (MET Norway)",
+ "modelUpdated": "2026-11-28T06:28:03Z",
+ "updated": "2026-11-28T08:07:34+01:00",
+ "current": {
+  "temp": -1.7,
+  "cond": "cloudy"
+ },
+ "days": [
+  {
+   "date": "2026-11-28",
+   "hi": -0.1,
+   "lo": -1.7,
+   "mm": 0.7,
+   "pop": 54,
+   "ptype": "snow",
+   "cond": "snow"
+  },
+  {
+   "date": "2026-11-29",
+   "hi": -0.4,
+   "lo": -1.0,
+   "mm": 4.4,
+   "pop": 95,
+   "ptype": "snow",
+   "cond": "snow"
+  },
+  {
+   "date": "2026-11-30",
+   "hi": 5.5,
+   "lo": -0.5,
+   "mm": 2.8,
+   "pop": 68,
+   "ptype": "rain",
+   "cond": "rain"
+  },
+  {
+   "date": "2026-12-01",
+   "hi": 6.9,
+   "lo": 5.5,
+   "mm": 5.6,
+   "pop": 60,
+   "ptype": "rain",
+   "cond": "rain"
+  },
+  {
+   "date": "2026-12-02",
+   "hi": 6.8,
+   "lo": 1.0,
+   "mm": 5.4,
+   "pop": 48,
+   "ptype": "rain",
+   "cond": "rain"
+  },
+  {
+   "date": "2026-12-03",
+   "hi": 3.4,
+   "lo": -0.1,
+   "mm": 0.0,
+   "pop": 14,
+   "ptype": null,
+   "cond": "partly_cloudy"
+  },
+  {
+   "date": "2026-12-04",
+   "hi": 1.9,
+   "lo": -1.4,
+   "mm": 0.0,
+   "pop": 8,
+   "ptype": null,
+   "cond": "partly_cloudy"
+  },
+  {
+   "date": "2026-12-05",
+   "hi": 0.8,
+   "lo": -1.4,
+   "mm": 2.6,
+   "pop": 20,
+   "ptype": "snow",
+   "cond": "snow"
+  },
+  {
+   "date": "2026-12-06",
+   "hi": 1.2,
+   "lo": -1.7,
+   "mm": 0.0,
+   "pop": 16,
+   "ptype": null,
+   "cond": "cloudy"
+  }
+ ]
+}
