@@ -1,0 +1,7 @@
+[
+ {"id": "kjelsas", "name": "Kjelsås", "lat": 59.96, "lon": 10.79, "alt": 120, "keys": []},
+ {"id": "stavanger", "name": "Stavanger", "lat": 58.97, "lon": 5.7331, "alt": 10, "keys": ["Stavanger"]},
+ {"id": "gulsviksetran", "name": "Gulsviksetran", "for": "Høgevarde", "lat": 60.319, "lon": 9.4707, "alt": 917, "keys": ["Høgevarde", "Gulsviksetran"]},
+ {"id": "holtardalen", "name": "Holtardalen", "for": "Rauland", "lat": 59.7102, "lon": 8.165, "alt": 1041, "keys": ["Rauland", "Holtardalen"]},
+ {"id": "laget", "name": "Laget, Tvedestrand", "for": "Risør", "lat": 58.6813, "lon": 9.071, "alt": 8, "keys": ["Risør"]}
+]

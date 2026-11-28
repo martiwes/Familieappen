@@ -1,18 +1,40 @@
-"""Henter Yr-varselet (MET Norway, api.met.no) for Kjelsås og lagrer et
-forenklet døgnvarsel i vaer/data/kjelsas.json, i formatet Familieappen bruker.
+"""Henter Yr-varselet (MET Norway, api.met.no) for hvert sted i vaer/steder.json og
+lagrer et forenklet døgnvarsel i vaer/data/<id>.json, i formatet Familieappen bruker.
+Kjelsås (kjelsas.json) hentes alltid. Andre steder vises i appen bare når stedet står
+i kalenderen. Et sted med «til» (YYYY-MM-DD) hentes ikke lenger etter den datoen.
 
 Hver dag har også «parts»: natt (00–06), morgen (06–12), ettermiddag (12–18) og
 kveld (18–24), slik Yr deler opp døgnet. I dag tas bare med det som er igjen."""
-import json, os, sys, urllib.request
+import json, os, sys, time, urllib.request
 from collections import defaultdict
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-LAT, LON, ALT = 59.96, 10.79, 120
 OSLO = ZoneInfo("Europe/Oslo")
-URL = f"https://api.met.no/weatherapi/locationforecast/2.0/complete?lat={LAT}&lon={LON}&altitude={ALT}"
 UA = os.environ.get("MET_USER_AGENT", "Familieappen/1.0")
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "kjelsas.json")
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(HERE, "data")
+STEDER = os.path.join(HERE, "steder.json")
+KJELSAS = {"id": "kjelsas", "name": "Kjelsås", "lat": 59.96, "lon": 10.79, "alt": 120, "keys": []}
+
+
+def places():
+    try:
+        with open(STEDER, encoding="utf-8") as f:
+            L = [p for p in json.load(f) if p.get("id") and "lat" in p and "lon" in p]
+    except (FileNotFoundError, ValueError) as e:
+        print(f"Kunne ikke lese steder.json ({e}), henter bare Kjelsås", file=sys.stderr)
+        L = []
+    if not any(p["id"] == "kjelsas" for p in L):
+        L.insert(0, KJELSAS)
+    return L
+
+
+def url_for(p):
+    u = f"https://api.met.no/weatherapi/locationforecast/2.0/complete?lat={float(p['lat']):.4f}&lon={float(p['lon']):.4f}"
+    if p.get("alt") is not None:
+        u += f"&altitude={int(round(float(p['alt'])))}"
+    return u
 
 
 def cond_of(sym):
@@ -97,7 +119,7 @@ def build(raw):
     first = ts[0]["data"]
     cur_sym = (first.get("next_1_hours") or first.get("next_6_hours") or {}).get("summary", {}).get("symbol_code")
     return {
-        "place": "Kjelsås",
+        "place": "Kjelsås",  # erstattes med stedets navn i main()
         "source": "Yr (MET Norway)",
         "modelUpdated": raw["properties"]["meta"]["updated_at"],
         "updated": datetime.now(OSLO).isoformat(timespec="seconds"),
@@ -106,20 +128,44 @@ def build(raw):
     }
 
 
+def fetch(p):
+    req = urllib.request.Request(url_for(p), headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def save(p, out):
+    out["place"] = p.get("name") or p["id"]
+    out["id"] = p["id"]
+    os.makedirs(DATA, exist_ok=True)
+    with open(os.path.join(DATA, f"{p['id']}.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+
+
 def main():
     if len(sys.argv) > 1:  # lokal test: python hent_vaer.py eksempel.json
-        raw = json.load(open(sys.argv[1]))
-    else:
-        req = urllib.request.Request(URL, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            raw = json.load(r)
-    out = build(raw)
-    if not out["days"]:
-        sys.exit("Fant ingen dager i varselet")
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=1)
-    print(f"Lagret {len(out['days'])} dager, modell {out['modelUpdated']}")
+        out = build(json.load(open(sys.argv[1])))
+        print(json.dumps(out, ensure_ascii=False)[:400])
+        return
+    today = datetime.now(OSLO).date().isoformat()
+    kjelsas_ok = False
+    for i, p in enumerate(places()):
+        if p["id"] != "kjelsas" and p.get("til") and p["til"] < today:
+            continue
+        if i:
+            time.sleep(1)  # vær snill med api.met.no
+        try:
+            out = build(fetch(p))
+            if not out["days"]:
+                raise ValueError("ingen dager i varselet")
+            save(p, out)
+            print(f"{p['id']}: {len(out['days'])} dager, modell {out['modelUpdated']}")
+            if p["id"] == "kjelsas":
+                kjelsas_ok = True
+        except Exception as e:
+            print(f"{p['id']}: feilet ({e})", file=sys.stderr)
+    if not kjelsas_ok:
+        sys.exit("Fikk ikke hentet varselet for Kjelsås")
 
 
 if __name__ == "__main__":
