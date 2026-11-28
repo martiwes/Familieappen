@@ -1,5 +1,8 @@
 """Henter Yr-varselet (MET Norway, api.met.no) for Kjelsås og lagrer et
-forenklet døgnvarsel i vaer/data/kjelsas.json, i formatet Familieappen bruker."""
+forenklet døgnvarsel i vaer/data/kjelsas.json, i formatet Familieappen bruker.
+
+Hver dag har også «parts»: natt (00–06), morgen (06–12), ettermiddag (12–18) og
+kveld (18–24), slik Yr deler opp døgnet. I dag tas bare med det som er igjen."""
 import json, os, sys, urllib.request
 from collections import defaultdict
 from datetime import datetime, timedelta
@@ -29,9 +32,13 @@ def ptype_of(sym):
     return c if c in ("snow", "sleet", "rain") else ("rain" if c == "thunder" else None)
 
 
+PARTS = ("natt", "morgen", "ettermiddag", "kveld")
+
+
 def build(raw):
     ts = raw["properties"]["timeseries"]
-    days = defaultdict(lambda: {"t": [], "mm": 0.0, "pop": [], "syms": [], "wet": defaultdict(float)})
+    days = defaultdict(lambda: {"t": [], "mm": 0.0, "pop": [], "syms": [], "wet": defaultdict(float),
+                                 "parts": defaultdict(lambda: {"t": [], "mm": 0.0, "sym": None})})
     for i, step in enumerate(ts):
         t = datetime.fromisoformat(step["time"].replace("Z", "+00:00"))
         local = t.astimezone(OSLO)
@@ -39,6 +46,12 @@ def build(raw):
         data = step["data"]
         temp = data.get("instant", {}).get("details", {}).get("air_temperature")
         if temp is not None: d["t"].append(temp)
+        part = d["parts"][PARTS[local.hour // 6]]
+        if temp is not None: part["t"].append(temp)
+        six_sym = data.get("next_6_hours", {}).get("summary", {}).get("symbol_code")
+        # Yr bruker 6-timerssymbolet fra starten av perioden
+        if six_sym and (part["sym"] is None or local.hour % 6 == 0):
+            part["sym"] = six_sym
         nxt = datetime.fromisoformat(ts[i + 1]["time"].replace("Z", "+00:00")) if i + 1 < len(ts) else t + timedelta(hours=6)
         hrs = (nxt - t).total_seconds() / 3600
         p = data.get("next_1_hours") if hrs <= 1.5 else data.get("next_6_hours")
@@ -47,6 +60,7 @@ def build(raw):
             det, sym = p.get("details", {}), p.get("summary", {}).get("symbol_code")
             mm = det.get("precipitation_amount") or 0.0
             d["mm"] += mm
+            part["mm"] += mm
             if det.get("probability_of_precipitation") is not None: d["pop"].append(det["probability_of_precipitation"])
             if sym:
                 # dagtid (09–18) teller mest for dagens symbol
@@ -55,7 +69,8 @@ def build(raw):
                 if pt and mm: d["wet"][pt] += mm
         six = data.get("next_6_hours", {}).get("details", {})
         for k in ("air_temperature_max", "air_temperature_min"):
-            if six.get(k) is not None and hrs > 1.5: d["t"].append(six[k])
+            if six.get(k) is not None and hrs > 1.5:
+                d["t"].append(six[k]); part["t"].append(six[k])
     out_days = []
     today = datetime.now(OSLO).date().isoformat()
     for date in sorted(days):
@@ -69,9 +84,15 @@ def build(raw):
             wet = max(d["wet"], key=d["wet"].get) if d["wet"] else "rain"
             cond = wet
         ptype = max(d["wet"], key=d["wet"].get) if d["wet"] else None
+        parts = []
+        for name in PARTS:
+            pt = d["parts"].get(name)
+            if not pt or not pt["t"]: continue
+            parts.append({"p": name, "cond": cond_of(pt["sym"]), "ptype": ptype_of(pt["sym"]),
+                          "t": round(max(pt["t"]), 1), "mm": round(pt["mm"], 1)})
         out_days.append({"date": date, "hi": round(max(d["t"]), 1), "lo": round(min(d["t"]), 1),
                          "mm": round(d["mm"], 1), "pop": round(max(d["pop"])) if d["pop"] else None,
-                         "ptype": ptype, "cond": cond})
+                         "ptype": ptype, "cond": cond, "parts": parts})
         if len(out_days) == 9: break
     first = ts[0]["data"]
     cur_sym = (first.get("next_1_hours") or first.get("next_6_hours") or {}).get("summary", {}).get("symbol_code")
