@@ -1,76 +1,58 @@
 {
  "place": "Laget, Tvedestrand",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-11-28T22:29:01Z",
- "updated": "2026-11-28T23:31:54+01:00",
+ "modelUpdated": "2026-11-29T03:30:56Z",
+ "updated": "2026-11-29T04:47:43+01:00",
  "current": {
-  "temp": 2.8,
+  "temp": 2.6,
   "cond": "cloudy"
  },
  "days": [
   {
-   "date": "2026-11-28",
-   "hi": 2.8,
-   "lo": 2.8,
-   "mm": 0.0,
-   "pop": 0,
-   "ptype": null,
-   "cond": "cloudy",
-   "parts": [
-    {
-     "p": "kveld",
-     "cond": "cloudy",
-     "ptype": null,
-     "t": 2.8,
-     "mm": 0.0
-    }
-   ]
-  },
-  {
    "date": "2026-11-29",
-   "hi": 3.9,
-   "lo": 1.5,
-   "mm": 14.1,
+   "hi": 3.4,
+   "lo": 1.8,
+   "mm": 10.9,
    "pop": 100,
    "ptype": "rain",
-   "cond": "rain",
+   "cond": "sleet",
    "parts": [
     {
      "p": "natt",
-     "cond": "cloudy",
-     "ptype": null,
-     "t": 2.8,
+     "cond": "rain",
+     "ptype": "rain",
+     "t": 2.6,
      "mm": 0.0
     },
     {
      "p": "morgen",
      "cond": "rain",
      "ptype": "rain",
-     "t": 2.9,
-     "mm": 4.6
+     "t": 2.6,
+     "mm": 4.1
     },
     {
      "p": "ettermiddag",
      "cond": "sleet",
      "ptype": "sleet",
-     "t": 2.4,
-     "mm": 7.9
+     "t": 2.6,
+     "mm": 4.7
     },
     {
      "p": "kveld",
      "cond": "rain",
      "ptype": "rain",
-     "t": 3.9,
-     "mm": 1.6
+     "t": 3.4,
+     "mm": 2.1
     }
    ]
   },
   {
    "date": "2026-11-30",
-   "hi": 8.2,
-   "lo": 1.8,
-   "mm": 0.7,
-   "pop": 67,
+   "hi": 8.0,
+   "lo": 3.0,
+   "mm": 0.8,
+   "pop": 69,
    "ptype": "rain",
    "cond": "cloudy",
    "parts": [
@@ -78,38 +60,38 @@
      "p": "natt",
      "cond": "rain",
      "ptype": "rain",
-     "t": 4.1,
-     "mm": 0.2
+     "t": 4.4,
+     "mm": 0.0
     },
     {
      "p": "morgen",
-     "cond": "fog",
+     "cond": "cloudy",
      "ptype": null,
-     "t": 2.4,
+     "t": 4.5,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
      "cond": "cloudy",
      "ptype": null,
-     "t": 7.0,
+     "t": 7.4,
      "mm": 0.0
     },
     {
      "p": "kveld",
      "cond": "rain",
      "ptype": "rain",
-     "t": 8.2,
-     "mm": 0.5
+     "t": 8.0,
+     "mm": 0.8
     }
    ]
   },
   {
    "date": "2026-12-01",
-   "hi": 9.2,
-   "lo": 7.4,
-   "mm": 3.9,
-   "pop": 72,
+   "hi": 9.0,
+   "lo": 7.6,
+   "mm": 3.8,
+   "pop": 88,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
@@ -117,21 +99,21 @@
      "p": "natt",
      "cond": "rain",
      "ptype": "rain",
-     "t": 9.1,
-     "mm": 1.1
+     "t": 8.9,
+     "mm": 1.0
     },
     {
      "p": "morgen",
      "cond": "cloudy",
      "ptype": null,
-     "t": 9.2,
+     "t": 9.0,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
      "cond": "cloudy",
      "ptype": null,
-     "t": 8.0,
+     "t": 8.7,
      "mm": 0.0
     },
     {
@@ -334,6 +316,45 @@
      "cond": "cloudy",
      "ptype": null,
      "t": 3.5,
+     "mm": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hi": 3.4,
+   "lo": 0.6,
+   "mm": 0.0,
+   "pop": 12,
+   "ptype": null,
+   "cond": "partly_cloudy",
+   "parts": [
+    {
+     "p": "natt",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "t": 2.8,
+     "mm": 0.0
+    },
+    {
+     "p": "morgen",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "t": 3.4,
+     "mm": 0.0
+    },
+    {
+     "p": "ettermiddag",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "t": 3.4,
+     "mm": 0.0
+    },
+    {
+     "p": "kveld",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "t": 2.1,
      "mm": 0.0
     }
    ]
