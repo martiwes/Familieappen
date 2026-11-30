@@ -1,40 +1,26 @@
 {
  "place": "Laget, Tvedestrand",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-11-30T02:31:09Z",
- "updated": "2026-11-30T04:30:19+01:00",
+ "modelUpdated": "2026-11-30T15:29:15Z",
+ "updated": "2026-11-30T16:40:40+01:00",
  "current": {
-  "temp": 2.5,
-  "cond": "rain"
+  "temp": 5.7,
+  "cond": "cloudy"
  },
  "days": [
   {
    "date": "2026-11-30",
-   "hi": 7.9,
-   "lo": -0.3,
-   "mm": 2.6,
-   "pop": 79,
+   "hi": 7.2,
+   "lo": 5.7,
+   "mm": 1.9,
+   "pop": 94,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
     {
-     "p": "natt",
+     "p": "ettermiddag",
      "cond": "rain",
      "ptype": "rain",
-     "t": 3.2,
-     "mm": 0.8
-    },
-    {
-     "p": "morgen",
-     "cond": "fog",
-     "ptype": null,
-     "t": 3.2,
-     "mm": 0.0
-    },
-    {
-     "p": "ettermiddag",
-     "cond": "cloudy",
-     "ptype": null,
      "t": 6.2,
      "mm": 0.0
     },
@@ -42,17 +28,17 @@
      "p": "kveld",
      "cond": "rain",
      "ptype": "rain",
-     "t": 7.9,
-     "mm": 1.8
+     "t": 7.2,
+     "mm": 1.9
     }
    ]
   },
   {
    "date": "2026-12-01",
-   "hi": 8.9,
-   "lo": 8.2,
-   "mm": 5.7,
-   "pop": 97,
+   "hi": 8.8,
+   "lo": 7.8,
+   "mm": 4.3,
+   "pop": 98,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
@@ -60,37 +46,37 @@
      "p": "natt",
      "cond": "rain",
      "ptype": "rain",
-     "t": 8.7,
-     "mm": 2.1
+     "t": 8.4,
+     "mm": 1.9
     },
     {
      "p": "morgen",
      "cond": "rain",
      "ptype": "rain",
-     "t": 8.9,
-     "mm": 0.9
+     "t": 8.8,
+     "mm": 0.5
     },
     {
      "p": "ettermiddag",
      "cond": "rain",
      "ptype": "rain",
      "t": 8.6,
-     "mm": 1.1
+     "mm": 0.9
     },
     {
      "p": "kveld",
      "cond": "rain",
      "ptype": "rain",
      "t": 8.4,
-     "mm": 1.6
+     "mm": 1.0
     }
    ]
   },
   {
    "date": "2026-12-02",
-   "hi": 9.2,
-   "lo": 3.5,
-   "mm": 2.7,
+   "hi": 9.1,
+   "lo": 1.5,
+   "mm": 4.0,
    "pop": 100,
    "ptype": "rain",
    "cond": "rain",
@@ -99,36 +85,36 @@
      "p": "natt",
      "cond": "rain",
      "ptype": "rain",
-     "t": 9.1,
-     "mm": 2.7
+     "t": 8.9,
+     "mm": 3.4
     },
     {
      "p": "morgen",
-     "cond": "cloudy",
-     "ptype": null,
-     "t": 9.2,
-     "mm": 0.0
+     "cond": "rain",
+     "ptype": "rain",
+     "t": 9.1,
+     "mm": 0.6
     },
     {
      "p": "ettermiddag",
-     "cond": "cloudy",
+     "cond": "partly_cloudy",
      "ptype": null,
-     "t": 6.7,
+     "t": 7.7,
      "mm": 0.0
     },
     {
      "p": "kveld",
-     "cond": "cloudy",
+     "cond": "clear",
      "ptype": null,
-     "t": 5.0,
+     "t": 4.3,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-03",
-   "hi": 6.9,
-   "lo": 2.9,
+   "hi": 7.3,
+   "lo": 1.0,
    "mm": 0.0,
    "pop": 6,
    "ptype": null,
@@ -138,36 +124,36 @@
      "p": "natt",
      "cond": "clear",
      "ptype": null,
-     "t": 4.7,
+     "t": 4.4,
      "mm": 0.0
     },
     {
      "p": "morgen",
-     "cond": "clear",
+     "cond": "partly_cloudy",
      "ptype": null,
-     "t": 6.9,
+     "t": 7.3,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
      "cond": "partly_cloudy",
      "ptype": null,
-     "t": 6.7,
+     "t": 7.0,
      "mm": 0.0
     },
     {
      "p": "kveld",
      "cond": "partly_cloudy",
      "ptype": null,
-     "t": 5.1,
+     "t": 5.7,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-04",
-   "hi": 5.7,
-   "lo": 1.4,
+   "hi": 5.8,
+   "lo": 1.7,
    "mm": 0.0,
    "pop": 4,
    "ptype": null,
@@ -177,116 +163,38 @@
      "p": "natt",
      "cond": "partly_cloudy",
      "ptype": null,
-     "t": 4.8,
+     "t": 4.6,
      "mm": 0.0
     },
     {
      "p": "morgen",
      "cond": "partly_cloudy",
      "ptype": null,
-     "t": 5.7,
+     "t": 5.8,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
      "cond": "partly_cloudy",
      "ptype": null,
-     "t": 5.7,
+     "t": 5.4,
      "mm": 0.0
     },
     {
      "p": "kveld",
      "cond": "partly_cloudy",
      "ptype": null,
-     "t": 2.7,
+     "t": 2.4,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-05",
-   "hi": 5.8,
-   "lo": 1.8,
+   "hi": 6.1,
+   "lo": 1.6,
    "mm": 0.0,
-   "pop": 6,
-   "ptype": null,
-   "cond": "cloudy",
-   "parts": [
-    {
-     "p": "natt",
-     "cond": "partly_cloudy",
-     "ptype": null,
-     "t": 3.5,
-     "mm": 0.0
-    },
-    {
-     "p": "morgen",
-     "cond": "partly_cloudy",
-     "ptype": null,
-     "t": 5.6,
-     "mm": 0.0
-    },
-    {
-     "p": "ettermiddag",
-     "cond": "cloudy",
-     "ptype": null,
-     "t": 5.8,
-     "mm": 0.0
-    },
-    {
-     "p": "kveld",
-     "cond": "cloudy",
-     "ptype": null,
-     "t": 5.8,
-     "mm": 0.0
-    }
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "hi": 6.3,
-   "lo": 1.8,
-   "mm": 0.0,
-   "pop": 6,
-   "ptype": null,
-   "cond": "clear",
-   "parts": [
-    {
-     "p": "natt",
-     "cond": "cloudy",
-     "ptype": null,
-     "t": 6.3,
-     "mm": 0.0
-    },
-    {
-     "p": "morgen",
-     "cond": "clear",
-     "ptype": null,
-     "t": 5.5,
-     "mm": 0.0
-    },
-    {
-     "p": "ettermiddag",
-     "cond": "clear",
-     "ptype": null,
-     "t": 5.5,
-     "mm": 0.0
-    },
-    {
-     "p": "kveld",
-     "cond": "partly_cloudy",
-     "ptype": null,
-     "t": 3.2,
-     "mm": 0.0
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "hi": 4.0,
-   "lo": 0.1,
-   "mm": 0.0,
-   "pop": 16,
+   "pop": 10,
    "ptype": null,
    "cond": "partly_cloudy",
    "parts": [
@@ -294,38 +202,38 @@
      "p": "natt",
      "cond": "partly_cloudy",
      "ptype": null,
-     "t": 3.2,
+     "t": 2.8,
      "mm": 0.0
     },
     {
      "p": "morgen",
      "cond": "partly_cloudy",
      "ptype": null,
-     "t": 4.0,
+     "t": 6.0,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
      "cond": "partly_cloudy",
      "ptype": null,
-     "t": 4.0,
+     "t": 6.1,
      "mm": 0.0
     },
     {
      "p": "kveld",
-     "cond": "partly_cloudy",
+     "cond": "cloudy",
      "ptype": null,
-     "t": 1.5,
+     "t": 6.1,
      "mm": 0.0
     }
    ]
   },
   {
-   "date": "2026-12-08",
-   "hi": 2.6,
-   "lo": -1.6,
+   "date": "2026-12-06",
+   "hi": 6.1,
+   "lo": 1.4,
    "mm": 0.0,
-   "pop": 12,
+   "pop": 14,
    "ptype": null,
    "cond": "clear",
    "parts": [
@@ -333,28 +241,106 @@
      "p": "natt",
      "cond": "cloudy",
      "ptype": null,
-     "t": 2.6,
+     "t": 6.1,
      "mm": 0.0
     },
     {
      "p": "morgen",
      "cond": "clear",
      "ptype": null,
-     "t": 2.5,
+     "t": 6.0,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
      "cond": "clear",
      "ptype": null,
-     "t": 2.5,
+     "t": 5.6,
      "mm": 0.0
     },
     {
      "p": "kveld",
      "cond": "clear",
      "ptype": null,
-     "t": 0.4,
+     "t": 3.4,
+     "mm": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hi": 4.0,
+   "lo": 0.3,
+   "mm": 0.0,
+   "pop": 18,
+   "ptype": null,
+   "cond": "partly_cloudy",
+   "parts": [
+    {
+     "p": "natt",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "t": 2.1,
+     "mm": 0.0
+    },
+    {
+     "p": "morgen",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "t": 4.0,
+     "mm": 0.0
+    },
+    {
+     "p": "ettermiddag",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "t": 4.0,
+     "mm": 0.0
+    },
+    {
+     "p": "kveld",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "t": 2.1,
+     "mm": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hi": 3.4,
+   "lo": 0.7,
+   "mm": 0.0,
+   "pop": 14,
+   "ptype": null,
+   "cond": "cloudy",
+   "parts": [
+    {
+     "p": "natt",
+     "cond": "cloudy",
+     "ptype": null,
+     "t": 2.3,
+     "mm": 0.0
+    },
+    {
+     "p": "morgen",
+     "cond": "cloudy",
+     "ptype": null,
+     "t": 3.4,
+     "mm": 0.0
+    },
+    {
+     "p": "ettermiddag",
+     "cond": "cloudy",
+     "ptype": null,
+     "t": 3.4,
+     "mm": 0.0
+    },
+    {
+     "p": "kveld",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "t": 2.4,
      "mm": 0.0
     }
    ]
