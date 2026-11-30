@@ -111,6 +111,7 @@ def build(raw):
             pt = d["parts"].get(name)
             if not pt or not pt["t"]: continue
             parts.append({"p": name, "cond": cond_of(pt["sym"]), "ptype": ptype_of(pt["sym"]),
+                          "sym": (pt["sym"] or "").split("_")[0] or None,
                           "t": round(max(pt["t"]), 1), "mm": round(pt["mm"], 1)})
         out_days.append({"date": date, "hi": round(max(d["t"]), 1), "lo": round(min(d["t"]), 1),
                          "mm": round(d["mm"], 1), "pop": round(max(d["pop"])) if d["pop"] else None,
