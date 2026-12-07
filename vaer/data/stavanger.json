@@ -1,44 +1,28 @@
 {
  "place": "Stavanger",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-07T03:29:55Z",
- "updated": "2026-12-07T04:34:40+01:00",
+ "modelUpdated": "2026-12-07T15:29:48Z",
+ "updated": "2026-12-07T16:38:10+01:00",
  "current": {
-  "temp": 4.9,
+  "temp": 6.7,
   "cond": "cloudy"
  },
  "days": [
   {
    "date": "2026-12-07",
-   "hi": 8.0,
-   "lo": 4.8,
-   "mm": 1.6,
-   "pop": 98,
-   "ptype": "rain",
-   "cond": "rain",
+   "hi": 7.0,
+   "lo": 6.5,
+   "mm": 0.0,
+   "pop": 19,
+   "ptype": null,
+   "cond": "partly_cloudy",
    "parts": [
-    {
-     "p": "natt",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "lightrain",
-     "t": 4.9,
-     "mm": 0.0
-    },
-    {
-     "p": "morgen",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "lightrain",
-     "t": 6.8,
-     "mm": 1.6
-    },
     {
      "p": "ettermiddag",
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": 8.0,
+     "t": 7.0,
      "mm": 0.0
     },
     {
@@ -53,9 +37,9 @@
   },
   {
    "date": "2026-12-08",
-   "hi": 5.7,
+   "hi": 5.8,
    "lo": 1.6,
-   "mm": 8.7,
+   "mm": 6.5,
    "pop": 100,
    "ptype": "rain",
    "cond": "rain",
@@ -64,8 +48,8 @@
      "p": "natt",
      "cond": "partly_cloudy",
      "ptype": null,
-     "sym": "partlycloudy",
-     "t": 5.7,
+     "sym": "fair",
+     "t": 5.8,
      "mm": 0.0
     },
     {
@@ -73,33 +57,33 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": 2.4,
+     "t": 3.0,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
-     "cond": "partly_cloudy",
+     "cond": "cloudy",
      "ptype": null,
-     "sym": "partlycloudy",
-     "t": 3.8,
-     "mm": 0.4
+     "sym": "cloudy",
+     "t": 3.4,
+     "mm": 0.1
     },
     {
      "p": "kveld",
      "cond": "rain",
      "ptype": "rain",
-     "sym": "heavyrain",
-     "t": 5.1,
-     "mm": 8.3
+     "sym": "rain",
+     "t": 4.6,
+     "mm": 6.4
     }
    ]
   },
   {
    "date": "2026-12-09",
-   "hi": 7.8,
-   "lo": 3.8,
-   "mm": 8.3,
-   "pop": 97,
+   "hi": 6.6,
+   "lo": 4.3,
+   "mm": 7.7,
+   "pop": 100,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
@@ -108,8 +92,8 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 5.6,
-     "mm": 6.2
+     "t": 5.5,
+     "mm": 5.5
     },
     {
      "p": "morgen",
@@ -117,49 +101,49 @@
      "ptype": "rain",
      "sym": "lightrain",
      "t": 6.0,
-     "mm": 0.2
+     "mm": 1.0
     },
     {
      "p": "ettermiddag",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
-     "t": 7.8,
-     "mm": 0.4
+     "cond": "rain",
+     "ptype": "rain",
+     "sym": "lightrain",
+     "t": 6.6,
+     "mm": 1.2
     },
     {
      "p": "kveld",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "lightrainshowers",
-     "t": 5.5,
-     "mm": 1.5
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "sym": "partlycloudy",
+     "t": 6.3,
+     "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-10",
-   "hi": 5.7,
-   "lo": 3.0,
-   "mm": 2.5,
-   "pop": 38,
+   "hi": 5.4,
+   "lo": 2.5,
+   "mm": 3.0,
+   "pop": 52,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
     {
      "p": "natt",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "lightrainshowers",
-     "t": 4.4,
-     "mm": 1.2
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "sym": "partlycloudy",
+     "t": 4.3,
+     "mm": 0.0
     },
     {
      "p": "morgen",
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": 5.5,
+     "t": 4.2,
      "mm": 0.0
     },
     {
@@ -167,68 +151,68 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrainshowers",
-     "t": 5.7,
-     "mm": 1.3
+     "t": 5.0,
+     "mm": 1.7
     },
     {
      "p": "kveld",
-     "cond": "partly_cloudy",
-     "ptype": null,
-     "sym": "partlycloudy",
-     "t": 5.3,
-     "mm": 0.0
+     "cond": "rain",
+     "ptype": "rain",
+     "sym": "lightrainshowers",
+     "t": 5.4,
+     "mm": 1.3
     }
    ]
   },
   {
    "date": "2026-12-11",
-   "hi": 4.9,
-   "lo": 0.5,
+   "hi": 5.2,
+   "lo": 0.4,
    "mm": 0.0,
-   "pop": 10,
+   "pop": 4,
    "ptype": null,
-   "cond": "partly_cloudy",
+   "cond": "clear",
    "parts": [
     {
      "p": "natt",
-     "cond": "clear",
+     "cond": "partly_cloudy",
      "ptype": null,
-     "sym": "clearsky",
-     "t": 4.9,
+     "sym": "partlycloudy",
+     "t": 5.2,
      "mm": 0.0
     },
     {
      "p": "morgen",
-     "cond": "partly_cloudy",
+     "cond": "clear",
      "ptype": null,
-     "sym": "fair",
-     "t": 2.9,
+     "sym": "clearsky",
+     "t": 3.3,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
-     "cond": "partly_cloudy",
+     "cond": "clear",
      "ptype": null,
-     "sym": "fair",
-     "t": 2.5,
+     "sym": "clearsky",
+     "t": 2.8,
      "mm": 0.0
     },
     {
      "p": "kveld",
      "cond": "partly_cloudy",
      "ptype": null,
-     "sym": "partlycloudy",
-     "t": 1.6,
+     "sym": "fair",
+     "t": 1.5,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-12",
-   "hi": 2.1,
-   "lo": -0.1,
+   "hi": 2.2,
+   "lo": 0.0,
    "mm": 0.0,
-   "pop": 14,
+   "pop": 8,
    "ptype": null,
    "cond": "partly_cloudy",
    "parts": [
@@ -236,16 +220,16 @@
      "p": "natt",
      "cond": "partly_cloudy",
      "ptype": null,
-     "sym": "partlycloudy",
+     "sym": "fair",
      "t": 1.4,
      "mm": 0.0
     },
     {
      "p": "morgen",
-     "cond": "cloudy",
+     "cond": "partly_cloudy",
      "ptype": null,
-     "sym": "cloudy",
-     "t": 1.9,
+     "sym": "partlycloudy",
+     "t": 1.8,
      "mm": 0.0
     },
     {
@@ -253,7 +237,7 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": 2.1,
+     "t": 2.2,
      "mm": 0.0
     },
     {
@@ -268,19 +252,19 @@
   },
   {
    "date": "2026-12-13",
-   "hi": 2.9,
-   "lo": 1.2,
-   "mm": 4.3,
-   "pop": 34,
-   "ptype": "rain",
-   "cond": "rain",
+   "hi": 2.4,
+   "lo": 0.3,
+   "mm": 0.0,
+   "pop": 28,
+   "ptype": null,
+   "cond": "partly_cloudy",
    "parts": [
     {
      "p": "natt",
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": 2.2,
+     "t": 1.9,
      "mm": 0.0
     },
     {
@@ -288,33 +272,33 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": 2.3,
+     "t": 2.4,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "rain",
-     "t": 2.5,
-     "mm": 2.3
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "sym": "partlycloudy",
+     "t": 2.2,
+     "mm": 0.0
     },
     {
      "p": "kveld",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "lightrain",
-     "t": 2.9,
-     "mm": 2.0
+     "cond": "cloudy",
+     "ptype": null,
+     "sym": "cloudy",
+     "t": 1.9,
+     "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-14",
-   "hi": 4.3,
-   "lo": 1.7,
+   "hi": 3.6,
+   "lo": 0.6,
    "mm": 0.0,
-   "pop": 24,
+   "pop": 32,
    "ptype": null,
    "cond": "cloudy",
    "parts": [
@@ -323,15 +307,15 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": 2.7,
+     "t": 2.3,
      "mm": 0.0
     },
     {
      "p": "morgen",
-     "cond": "partly_cloudy",
+     "cond": "cloudy",
      "ptype": null,
-     "sym": "partlycloudy",
-     "t": 2.3,
+     "sym": "cloudy",
+     "t": 3.0,
      "mm": 0.0
     },
     {
@@ -339,15 +323,15 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": 3.8,
+     "t": 3.6,
      "mm": 0.0
     },
     {
      "p": "kveld",
-     "cond": "cloudy",
+     "cond": "partly_cloudy",
      "ptype": null,
-     "sym": "cloudy",
-     "t": 4.3,
+     "sym": "partlycloudy",
+     "t": 2.8,
      "mm": 0.0
     }
    ]
@@ -355,9 +339,9 @@
   {
    "date": "2026-12-15",
    "hi": 7.2,
-   "lo": 3.8,
-   "mm": 5.9,
-   "pop": 46,
+   "lo": 1.6,
+   "mm": 5.6,
+   "pop": 44,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
@@ -366,7 +350,7 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": 5.1,
+     "t": 4.5,
      "mm": 0.0
     },
     {
@@ -374,7 +358,7 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": 5.4,
+     "t": 5.2,
      "mm": 0.0
     },
     {
@@ -382,8 +366,8 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 6.7,
-     "mm": 2.9
+     "t": 6.2,
+     "mm": 2.8
     },
     {
      "p": "kveld",
@@ -391,7 +375,7 @@
      "ptype": "rain",
      "sym": "rain",
      "t": 7.2,
-     "mm": 3.0
+     "mm": 2.8
     }
    ]
   }
