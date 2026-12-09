@@ -1,45 +1,18 @@
 {
  "place": "Gulsviksetran",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-08T16:28:40Z",
- "updated": "2026-12-08T17:50:50+01:00",
+ "modelUpdated": "2026-12-09T02:28:30Z",
+ "updated": "2026-12-09T03:43:01+01:00",
  "current": {
-  "temp": -6.1,
-  "cond": "partly_cloudy"
+  "temp": -4.9,
+  "cond": "snow"
  },
  "days": [
   {
-   "date": "2026-12-08",
-   "hi": -4.8,
-   "lo": -7.9,
-   "mm": 0.0,
-   "pop": 2,
-   "ptype": null,
-   "cond": "partly_cloudy",
-   "parts": [
-    {
-     "p": "ettermiddag",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
-     "t": -6.1,
-     "mm": 0.0
-    },
-    {
-     "p": "kveld",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
-     "t": -4.8,
-     "mm": 0.0
-    }
-   ]
-  },
-  {
    "date": "2026-12-09",
-   "hi": -1.1,
-   "lo": -4.9,
-   "mm": 2.9,
+   "hi": -1.8,
+   "lo": -5.3,
+   "mm": 1.7,
    "pop": 100,
    "ptype": "snow",
    "cond": "snow",
@@ -49,23 +22,23 @@
      "cond": "snow",
      "ptype": "snow",
      "sym": "lightsnow",
-     "t": -4.4,
-     "mm": 1.9
+     "t": -4.9,
+     "mm": 0.8
     },
     {
      "p": "morgen",
      "cond": "snow",
      "ptype": "snow",
      "sym": "lightsnow",
-     "t": -3.1,
-     "mm": 1.0
+     "t": -3.5,
+     "mm": 0.9
     },
     {
      "p": "ettermiddag",
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": -1.2,
+     "t": -1.8,
      "mm": 0.0
     },
     {
@@ -73,34 +46,34 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "fair",
-     "t": -1.1,
+     "t": -1.8,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-10",
-   "hi": -3.3,
+   "hi": -4.2,
    "lo": -6.6,
    "mm": 0.0,
-   "pop": 9,
+   "pop": 17,
    "ptype": null,
-   "cond": "partly_cloudy",
+   "cond": "cloudy",
    "parts": [
     {
      "p": "natt",
      "cond": "clear",
      "ptype": null,
      "sym": "clearsky",
-     "t": -5.1,
+     "t": -6.0,
      "mm": 0.0
     },
     {
      "p": "morgen",
-     "cond": "partly_cloudy",
+     "cond": "clear",
      "ptype": null,
-     "sym": "fair",
-     "t": -4.9,
+     "sym": "clearsky",
+     "t": -5.3,
      "mm": 0.0
     },
     {
@@ -108,7 +81,7 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": -4.0,
+     "t": -4.5,
      "mm": 0.0
     },
     {
@@ -116,26 +89,26 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": -3.3,
+     "t": -4.2,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-11",
-   "hi": -3.4,
-   "lo": -9.4,
+   "hi": -4.4,
+   "lo": -10.0,
    "mm": 0.0,
-   "pop": 14,
+   "pop": 31,
    "ptype": null,
-   "cond": "partly_cloudy",
+   "cond": "clear",
    "parts": [
     {
      "p": "natt",
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": -3.4,
+     "t": -4.7,
      "mm": 0.0
     },
     {
@@ -143,15 +116,15 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": -3.6,
+     "t": -4.4,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
-     "cond": "partly_cloudy",
+     "cond": "clear",
      "ptype": null,
-     "sym": "partlycloudy",
-     "t": -4.5,
+     "sym": "clearsky",
+     "t": -5.2,
      "mm": 0.0
     },
     {
@@ -159,17 +132,17 @@
      "cond": "clear",
      "ptype": null,
      "sym": "clearsky",
-     "t": -7.5,
+     "t": -7.7,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-12",
-   "hi": -7.9,
-   "lo": -10.8,
+   "hi": -8.8,
+   "lo": -12.2,
    "mm": 0.0,
-   "pop": 4,
+   "pop": 6,
    "ptype": null,
    "cond": "partly_cloudy",
    "parts": [
@@ -177,8 +150,8 @@
      "p": "natt",
      "cond": "partly_cloudy",
      "ptype": null,
-     "sym": "partlycloudy",
-     "t": -8.1,
+     "sym": "fair",
+     "t": -9.1,
      "mm": 0.0
     },
     {
@@ -186,15 +159,15 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "fair",
-     "t": -8.1,
+     "t": -8.8,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
      "cond": "partly_cloudy",
      "ptype": null,
-     "sym": "partlycloudy",
-     "t": -7.9,
+     "sym": "fair",
+     "t": -8.8,
      "mm": 0.0
     },
     {
@@ -202,26 +175,26 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": -9.5,
+     "t": -10.1,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-13",
-   "hi": -8.1,
-   "lo": -11.5,
+   "hi": -9.9,
+   "lo": -12.1,
    "mm": 0.0,
-   "pop": 18,
+   "pop": 8,
    "ptype": null,
-   "cond": "partly_cloudy",
+   "cond": "cloudy",
    "parts": [
     {
      "p": "natt",
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": -9.7,
+     "t": -10.1,
      "mm": 0.0
     },
     {
@@ -229,76 +202,76 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": -8.8,
+     "t": -9.9,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
-     "cond": "partly_cloudy",
+     "cond": "cloudy",
      "ptype": null,
-     "sym": "partlycloudy",
-     "t": -8.8,
+     "sym": "cloudy",
+     "t": -9.9,
      "mm": 0.0
     },
     {
      "p": "kveld",
-     "cond": "cloudy",
+     "cond": "partly_cloudy",
      "ptype": null,
-     "sym": "cloudy",
-     "t": -8.1,
+     "sym": "partlycloudy",
+     "t": -10.5,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-14",
-   "hi": -8.1,
-   "lo": -12.3,
+   "hi": -10.8,
+   "lo": -13.3,
    "mm": 0.0,
-   "pop": 16,
+   "pop": 14,
    "ptype": null,
-   "cond": "cloudy",
+   "cond": "clear",
    "parts": [
     {
      "p": "natt",
-     "cond": "cloudy",
+     "cond": "partly_cloudy",
      "ptype": null,
-     "sym": "cloudy",
-     "t": -8.1,
+     "sym": "partlycloudy",
+     "t": -10.8,
      "mm": 0.0
     },
     {
      "p": "morgen",
-     "cond": "cloudy",
+     "cond": "partly_cloudy",
      "ptype": null,
-     "sym": "cloudy",
-     "t": -8.2,
+     "sym": "partlycloudy",
+     "t": -11.2,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
-     "cond": "cloudy",
+     "cond": "clear",
      "ptype": null,
-     "sym": "cloudy",
-     "t": -8.3,
+     "sym": "clearsky",
+     "t": -11.4,
      "mm": 0.0
     },
     {
      "p": "kveld",
-     "cond": "partly_cloudy",
+     "cond": "clear",
      "ptype": null,
-     "sym": "fair",
-     "t": -9.4,
+     "sym": "clearsky",
+     "t": -11.0,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-15",
-   "hi": -4.4,
-   "lo": -11.7,
-   "mm": 2.8,
-   "pop": 30,
+   "hi": -6.1,
+   "lo": -11.6,
+   "mm": 3.7,
+   "pop": 32,
    "ptype": "snow",
    "cond": "snow",
    "parts": [
@@ -307,7 +280,7 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": -7.5,
+     "t": -9.0,
      "mm": 0.0
     },
     {
@@ -315,33 +288,76 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": -6.3,
+     "t": -6.6,
      "mm": 0.0
     },
     {
      "p": "ettermiddag",
-     "cond": "snow",
-     "ptype": "snow",
-     "sym": "snow",
-     "t": -6.0,
-     "mm": 2.8
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "sym": "partlycloudy",
+     "t": -6.8,
+     "mm": 0.0
     },
     {
      "p": "kveld",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
-     "t": -4.4,
-     "mm": 0.0
+     "cond": "snow",
+     "ptype": "snow",
+     "sym": "snow",
+     "t": -6.1,
+     "mm": 3.7
     }
    ]
   },
   {
    "date": "2026-12-16",
-   "hi": -1.9,
-   "lo": -4.7,
+   "hi": -3.4,
+   "lo": -6.6,
+   "mm": 5.0,
+   "pop": 30,
+   "ptype": "snow",
+   "cond": "snow",
+   "parts": [
+    {
+     "p": "natt",
+     "cond": "snow",
+     "ptype": "snow",
+     "sym": "snow",
+     "t": -5.2,
+     "mm": 2.6
+    },
+    {
+     "p": "morgen",
+     "cond": "cloudy",
+     "ptype": null,
+     "sym": "cloudy",
+     "t": -3.4,
+     "mm": 0.0
+    },
+    {
+     "p": "ettermiddag",
+     "cond": "cloudy",
+     "ptype": null,
+     "sym": "cloudy",
+     "t": -3.9,
+     "mm": 0.0
+    },
+    {
+     "p": "kveld",
+     "cond": "snow",
+     "ptype": "snow",
+     "sym": "snow",
+     "t": -3.4,
+     "mm": 2.4
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hi": -2.5,
+   "lo": -4.0,
    "mm": 0.0,
-   "pop": 26,
+   "pop": 30,
    "ptype": null,
    "cond": "cloudy",
    "parts": [
@@ -350,15 +366,15 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": -2.9,
+     "t": -2.5,
      "mm": 0.0
     },
     {
      "p": "morgen",
-     "cond": "partly_cloudy",
+     "cond": "cloudy",
      "ptype": null,
-     "sym": "partlycloudy",
-     "t": -1.9,
+     "sym": "cloudy",
+     "t": -2.7,
      "mm": 0.0
     },
     {
@@ -366,7 +382,7 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": -2.0,
+     "t": -2.7,
      "mm": 0.0
     },
     {
@@ -374,7 +390,7 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": -2.2,
+     "t": -3.2,
      "mm": 0.0
     }
    ]
