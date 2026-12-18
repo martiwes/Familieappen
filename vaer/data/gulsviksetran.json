@@ -1,61 +1,53 @@
 {
  "place": "Gulsviksetran",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-18T00:27:56Z",
- "updated": "2026-12-18T01:45:03+01:00",
+ "modelUpdated": "2026-12-18T06:30:49Z",
+ "updated": "2026-12-18T07:43:16+01:00",
  "current": {
-  "temp": -2.8,
+  "temp": -2.6,
   "cond": "partly_cloudy"
  },
  "days": [
   {
    "date": "2026-12-18",
-   "hi": -2.1,
-   "lo": -3.1,
-   "mm": 8.7,
+   "hi": -1.5,
+   "lo": -3.0,
+   "mm": 7.4,
    "pop": 100,
    "ptype": "snow",
    "cond": "snow",
    "parts": [
     {
-     "p": "natt",
-     "cond": "partly_cloudy",
-     "ptype": null,
-     "sym": "partlycloudy",
-     "t": -2.5,
-     "mm": 0.0
-    },
-    {
      "p": "morgen",
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": -2.3,
-     "mm": 0.3
+     "t": -1.5,
+     "mm": 0.0
     },
     {
      "p": "ettermiddag",
      "cond": "snow",
      "ptype": "snow",
      "sym": "lightsnow",
-     "t": -2.1,
-     "mm": 2.2
+     "t": -1.8,
+     "mm": 2.1
     },
     {
      "p": "kveld",
      "cond": "snow",
      "ptype": "snow",
      "sym": "snow",
-     "t": -2.5,
-     "mm": 6.2
+     "t": -2.2,
+     "mm": 5.3
     }
    ]
   },
   {
    "date": "2026-12-19",
-   "hi": -0.9,
-   "lo": -3.1,
-   "mm": 13.5,
+   "hi": -1.1,
+   "lo": -3.0,
+   "mm": 14.0,
    "pop": 100,
    "ptype": "snow",
    "cond": "snow",
@@ -65,24 +57,24 @@
      "cond": "snow",
      "ptype": "snow",
      "sym": "snow",
-     "t": -1.4,
-     "mm": 4.0
+     "t": -1.9,
+     "mm": 4.9
     },
     {
      "p": "morgen",
      "cond": "snow",
      "ptype": "snow",
      "sym": "snow",
-     "t": -0.9,
-     "mm": 4.9
+     "t": -1.2,
+     "mm": 4.5
     },
     {
      "p": "ettermiddag",
      "cond": "snow",
      "ptype": "snow",
      "sym": "snow",
-     "t": -1.3,
-     "mm": 3.0
+     "t": -1.1,
+     "mm": 2.6
     },
     {
      "p": "kveld",
@@ -90,16 +82,16 @@
      "ptype": "snow",
      "sym": "lightsnow",
      "t": -1.6,
-     "mm": 1.6
+     "mm": 2.0
     }
    ]
   },
   {
    "date": "2026-12-20",
    "hi": -0.5,
-   "lo": -2.1,
-   "mm": 3.7,
-   "pop": 83,
+   "lo": -2.7,
+   "mm": 5.9,
+   "pop": 94,
    "ptype": "snow",
    "cond": "snow",
    "parts": [
@@ -109,15 +101,15 @@
      "ptype": "snow",
      "sym": "lightsnow",
      "t": -1.6,
-     "mm": 1.5
+     "mm": 1.3
     },
     {
      "p": "morgen",
      "cond": "snow",
      "ptype": "snow",
-     "sym": "lightsnow",
-     "t": -0.5,
-     "mm": 2.2
+     "sym": "snow",
+     "t": -2.1,
+     "mm": 4.3
     },
     {
      "p": "ettermiddag",
@@ -125,7 +117,7 @@
      "ptype": null,
      "sym": "cloudy",
      "t": -0.6,
-     "mm": 0.0
+     "mm": 0.3
     },
     {
      "p": "kveld",
