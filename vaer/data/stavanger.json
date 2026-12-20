@@ -1,21 +1,21 @@
 {
  "place": "Stavanger",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-19T22:28:49Z",
- "updated": "2026-12-20T00:09:31+01:00",
+ "modelUpdated": "2026-12-20T01:29:33Z",
+ "updated": "2026-12-20T02:58:45+01:00",
  "current": {
-  "temp": 7.0,
+  "temp": 7.7,
   "cond": "partly_cloudy"
  },
  "days": [
   {
    "date": "2026-12-20",
    "hi": 8.0,
-   "lo": 6.6,
-   "mm": 0.7,
-   "pop": 40,
+   "lo": 6.8,
+   "mm": 1.0,
+   "pop": 53,
    "ptype": "rain",
-   "cond": "cloudy",
+   "cond": "rain",
    "parts": [
     {
      "p": "natt",
@@ -30,41 +30,41 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrain",
-     "t": 7.6,
-     "mm": 0.7
+     "t": 7.7,
+     "mm": 0.5
     },
     {
      "p": "ettermiddag",
      "cond": "rain",
      "ptype": "rain",
-     "sym": "lightrain",
-     "t": 7.5,
-     "mm": 0.0
+     "sym": "lightrainshowers",
+     "t": 7.8,
+     "mm": 0.5
     },
     {
      "p": "kveld",
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrain",
-     "t": 7.2,
+     "t": 7.3,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-21",
-   "hi": 7.1,
-   "lo": 5.8,
+   "hi": 6.9,
+   "lo": 5.9,
    "mm": 0.0,
-   "pop": 36,
+   "pop": 31,
    "ptype": null,
-   "cond": "partly_cloudy",
+   "cond": "cloudy",
    "parts": [
     {
      "p": "natt",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "lightrain",
+     "cond": "cloudy",
+     "ptype": null,
+     "sym": "cloudy",
      "t": 6.8,
      "mm": 0.0
     },
@@ -73,7 +73,7 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": 6.8,
+     "t": 6.5,
      "mm": 0.0
     },
     {
@@ -81,7 +81,7 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": 7.1,
+     "t": 6.9,
      "mm": 0.0
     },
     {
@@ -89,7 +89,7 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": 6.1,
+     "t": 6.3,
      "mm": 0.0
     }
    ]
@@ -97,7 +97,7 @@
   {
    "date": "2026-12-22",
    "hi": 6.8,
-   "lo": 5.5,
+   "lo": 5.3,
    "mm": 2.9,
    "pop": 50,
    "ptype": "rain",
