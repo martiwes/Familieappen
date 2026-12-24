@@ -1,44 +1,28 @@
 {
  "place": "Gulsviksetran",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-24T10:28:45Z",
- "updated": "2026-12-24T11:36:44+01:00",
+ "modelUpdated": "2026-12-24T17:28:14Z",
+ "updated": "2026-12-24T18:48:52+01:00",
  "current": {
   "temp": -1.0,
-  "cond": "cloudy"
+  "cond": "fog"
  },
  "days": [
   {
    "date": "2026-12-24",
-   "hi": -0.9,
-   "lo": -4.4,
+   "hi": -1.0,
+   "lo": -1.9,
    "mm": 0.0,
-   "pop": 32,
+   "pop": 2,
    "ptype": null,
-   "cond": "cloudy",
+   "cond": "fog",
    "parts": [
-    {
-     "p": "morgen",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
-     "t": -1.0,
-     "mm": 0.0
-    },
-    {
-     "p": "ettermiddag",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
-     "t": -0.9,
-     "mm": 0.0
-    },
     {
      "p": "kveld",
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": -2.3,
+     "t": -1.0,
      "mm": 0.0
     }
    ]
@@ -46,26 +30,26 @@
   {
    "date": "2026-12-25",
    "hi": 1.8,
-   "lo": -2.2,
-   "mm": 0.1,
-   "pop": 49,
+   "lo": -1.8,
+   "mm": 0.4,
+   "pop": 52,
    "ptype": "snow",
    "cond": "cloudy",
    "parts": [
     {
      "p": "natt",
-     "cond": "fog",
-     "ptype": null,
-     "sym": "fog",
+     "cond": "sleet",
+     "ptype": "sleet",
+     "sym": "lightsleet",
      "t": -1.1,
-     "mm": 0.1
+     "mm": 0.4
     },
     {
      "p": "morgen",
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 0.9,
+     "t": 0.8,
      "mm": 0.0
     },
     {
@@ -73,7 +57,7 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": 1.7,
+     "t": 1.6,
      "mm": 0.0
     },
     {
@@ -89,9 +73,9 @@
   {
    "date": "2026-12-26",
    "hi": 2.4,
-   "lo": 1.1,
-   "mm": 2.9,
-   "pop": 70,
+   "lo": 1.5,
+   "mm": 3.4,
+   "pop": 67,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
@@ -100,16 +84,16 @@
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 2.1,
+     "t": 1.9,
      "mm": 0.0
     },
     {
      "p": "morgen",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "lightrain",
-     "t": 2.1,
-     "mm": 0.9
+     "cond": "fog",
+     "ptype": null,
+     "sym": "fog",
+     "t": 2.0,
+     "mm": 0.5
     },
     {
      "p": "ettermiddag",
@@ -117,15 +101,15 @@
      "ptype": "rain",
      "sym": "lightrain",
      "t": 2.3,
-     "mm": 1.7
+     "mm": 1.5
     },
     {
      "p": "kveld",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
+     "cond": "rain",
+     "ptype": "rain",
+     "sym": "lightrain",
      "t": 2.4,
-     "mm": 0.3
+     "mm": 1.4
     }
    ]
   },

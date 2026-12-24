@@ -1,54 +1,38 @@
 {
  "place": "Kjelsås",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-24T10:28:45Z",
- "updated": "2026-12-24T11:36:41+01:00",
+ "modelUpdated": "2026-12-24T17:28:14Z",
+ "updated": "2026-12-24T18:48:48+01:00",
  "current": {
   "temp": 2.7,
-  "cond": "fog"
+  "cond": "cloudy"
  },
  "days": [
   {
    "date": "2026-12-24",
    "hi": 2.7,
-   "lo": 1.8,
+   "lo": 2.2,
    "mm": 0.0,
-   "pop": 27,
+   "pop": 16,
    "ptype": null,
    "cond": "cloudy",
    "parts": [
-    {
-     "p": "morgen",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
-     "t": 2.7,
-     "mm": 0.0
-    },
-    {
-     "p": "ettermiddag",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
-     "t": 2.7,
-     "mm": 0.0
-    },
     {
      "p": "kveld",
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": 2.1,
+     "t": 2.7,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-25",
-   "hi": 4.7,
-   "lo": 2.1,
-   "mm": 2.1,
-   "pop": 57,
+   "hi": 5.2,
+   "lo": 2.2,
+   "mm": 1.8,
+   "pop": 52,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
@@ -57,7 +41,7 @@
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 2.5,
+     "t": 2.7,
      "mm": 0.0
     },
     {
@@ -65,33 +49,33 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrain",
-     "t": 4.1,
-     "mm": 1.5
+     "t": 4.4,
+     "mm": 0.9
     },
     {
      "p": "ettermiddag",
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrain",
-     "t": 4.7,
-     "mm": 0.6
+     "t": 5.2,
+     "mm": 0.9
     },
     {
      "p": "kveld",
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 4.6,
+     "t": 5.0,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-26",
-   "hi": 6.9,
+   "hi": 6.7,
    "lo": 4.5,
-   "mm": 3.7,
-   "pop": 51,
+   "mm": 8.0,
+   "pop": 76,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
@@ -108,8 +92,8 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrain",
-     "t": 5.6,
-     "mm": 1.8
+     "t": 5.2,
+     "mm": 1.7
     },
     {
      "p": "ettermiddag",
@@ -117,25 +101,25 @@
      "ptype": "rain",
      "sym": "lightrain",
      "t": 6.7,
-     "mm": 0.3
+     "mm": 0.9
     },
     {
      "p": "kveld",
      "cond": "rain",
      "ptype": "rain",
-     "sym": "lightrain",
-     "t": 6.9,
-     "mm": 1.6
+     "sym": "rain",
+     "t": 6.6,
+     "mm": 5.4
     }
    ]
   },
   {
    "date": "2026-12-27",
-   "hi": 5.5,
+   "hi": 5.7,
    "lo": 0.7,
-   "mm": 0.0,
-   "pop": 24,
-   "ptype": null,
+   "mm": 0.9,
+   "pop": 58,
+   "ptype": "rain",
    "cond": "cloudy",
    "parts": [
     {
@@ -143,8 +127,8 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": 5.5,
-     "mm": 0.0
+     "t": 5.7,
+     "mm": 0.9
     },
     {
      "p": "morgen",

@@ -1,54 +1,38 @@
 {
  "place": "Holtardalen",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-24T10:28:45Z",
- "updated": "2026-12-24T11:36:46+01:00",
+ "modelUpdated": "2026-12-24T17:28:14Z",
+ "updated": "2026-12-24T18:48:54+01:00",
  "current": {
-  "temp": -0.7,
-  "cond": "cloudy"
+  "temp": -2.6,
+  "cond": "partly_cloudy"
  },
  "days": [
   {
    "date": "2026-12-24",
-   "hi": -0.5,
-   "lo": -5.1,
+   "hi": -2.6,
+   "lo": -4.2,
    "mm": 0.0,
-   "pop": 10,
+   "pop": 0,
    "ptype": null,
    "cond": "partly_cloudy",
    "parts": [
-    {
-     "p": "morgen",
-     "cond": "partly_cloudy",
-     "ptype": null,
-     "sym": "partlycloudy",
-     "t": -0.7,
-     "mm": 0.0
-    },
-    {
-     "p": "ettermiddag",
-     "cond": "partly_cloudy",
-     "ptype": null,
-     "sym": "partlycloudy",
-     "t": -0.5,
-     "mm": 0.0
-    },
     {
      "p": "kveld",
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": -3.4,
+     "t": -2.6,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-25",
-   "hi": 2.2,
-   "lo": -2.9,
-   "mm": 2.3,
-   "pop": 85,
+   "hi": 2.4,
+   "lo": -2.4,
+   "mm": 2.6,
+   "pop": 91,
    "ptype": "snow",
    "cond": "snow",
    "parts": [
@@ -58,49 +42,49 @@
      "ptype": "snow",
      "sym": "lightsnow",
      "t": -1.5,
-     "mm": 1.2
+     "mm": 1.4
     },
     {
      "p": "morgen",
      "cond": "sleet",
      "ptype": "sleet",
      "sym": "lightsleet",
-     "t": 0.8,
-     "mm": 1.1
+     "t": 1.0,
+     "mm": 0.9
     },
     {
      "p": "ettermiddag",
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 1.7,
-     "mm": 0.0
+     "t": 2.0,
+     "mm": 0.3
     },
     {
      "p": "kveld",
-     "cond": "fog",
+     "cond": "cloudy",
      "ptype": null,
-     "sym": "fog",
-     "t": 2.2,
+     "sym": "cloudy",
+     "t": 2.4,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-26",
-   "hi": 2.8,
-   "lo": -0.3,
-   "mm": 13.9,
-   "pop": 91,
+   "hi": 2.9,
+   "lo": 0.0,
+   "mm": 14.0,
+   "pop": 96,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
     {
      "p": "natt",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "lightrain",
-     "t": 2.6,
+     "cond": "cloudy",
+     "ptype": null,
+     "sym": "cloudy",
+     "t": 2.5,
      "mm": 0.0
     },
     {
@@ -108,24 +92,24 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 2.6,
-     "mm": 5.6
+     "t": 2.5,
+     "mm": 4.4
     },
     {
      "p": "ettermiddag",
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 2.8,
-     "mm": 5.3
+     "t": 2.9,
+     "mm": 6.1
     },
     {
      "p": "kveld",
      "cond": "sleet",
      "ptype": "sleet",
-     "sym": "lightsleet",
-     "t": 1.5,
-     "mm": 3.0
+     "sym": "sleet",
+     "t": 1.6,
+     "mm": 3.5
     }
    ]
   },
@@ -133,7 +117,7 @@
    "date": "2026-12-27",
    "hi": 1.9,
    "lo": -2.5,
-   "mm": 6.2,
+   "mm": 6.3,
    "pop": 74,
    "ptype": "snow",
    "cond": "snow",
@@ -144,7 +128,7 @@
      "ptype": null,
      "sym": "cloudy",
      "t": -0.3,
-     "mm": 0.0
+     "mm": 0.1
     },
     {
      "p": "morgen",
