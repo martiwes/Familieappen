@@ -1,98 +1,36 @@
 {
  "place": "Laget, Tvedestrand",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-23T20:28:24Z",
- "updated": "2026-12-23T22:22:42+01:00",
+ "modelUpdated": "2026-12-24T02:37:13Z",
+ "updated": "2026-12-24T03:43:27+01:00",
  "current": {
-  "temp": 5.8,
+  "temp": 6.2,
   "cond": "rain"
  },
  "days": [
   {
-   "date": "2026-12-23",
-   "hi": 5.9,
-   "lo": 5.8,
-   "mm": 1.1,
-   "pop": 81,
-   "ptype": "rain",
-   "cond": "rain",
-   "parts": [
-    {
-     "p": "kveld",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "rain",
-     "t": 5.9,
-     "mm": 1.1
-    }
-   ]
-  },
-  {
    "date": "2026-12-24",
    "hi": 6.2,
-   "lo": 2.4,
-   "mm": 1.4,
-   "pop": 71,
-   "ptype": "rain",
-   "cond": "rain",
-   "parts": [
-    {
-     "p": "natt",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "lightrain",
-     "t": 6.2,
-     "mm": 1.4
-    },
-    {
-     "p": "morgen",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
-     "t": 4.3,
-     "mm": 0.0
-    },
-    {
-     "p": "ettermiddag",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
-     "t": 4.1,
-     "mm": 0.0
-    },
-    {
-     "p": "kveld",
-     "cond": "cloudy",
-     "ptype": null,
-     "sym": "cloudy",
-     "t": 2.9,
-     "mm": 0.0
-    }
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "hi": 5.1,
-   "lo": 2.4,
-   "mm": 0.4,
-   "pop": 73,
+   "lo": 2.9,
+   "mm": 0.2,
+   "pop": 54,
    "ptype": "rain",
    "cond": "cloudy",
    "parts": [
     {
      "p": "natt",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "lightrain",
-     "t": 3.8,
-     "mm": 0.4
+     "cond": "fog",
+     "ptype": null,
+     "sym": "fog",
+     "t": 6.2,
+     "mm": 0.2
     },
     {
      "p": "morgen",
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 4.5,
+     "t": 5.5,
      "mm": 0.0
     },
     {
@@ -100,6 +38,49 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
+     "t": 3.9,
+     "mm": 0.0
+    },
+    {
+     "p": "kveld",
+     "cond": "cloudy",
+     "ptype": null,
+     "sym": "cloudy",
+     "t": 3.1,
+     "mm": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "hi": 5.5,
+   "lo": 2.8,
+   "mm": 0.4,
+   "pop": 63,
+   "ptype": "rain",
+   "cond": "fog",
+   "parts": [
+    {
+     "p": "natt",
+     "cond": "rain",
+     "ptype": "rain",
+     "sym": "lightrain",
+     "t": 3.2,
+     "mm": 0.3
+    },
+    {
+     "p": "morgen",
+     "cond": "fog",
+     "ptype": null,
+     "sym": "fog",
+     "t": 4.9,
+     "mm": 0.1
+    },
+    {
+     "p": "ettermiddag",
+     "cond": "fog",
+     "ptype": null,
+     "sym": "fog",
      "t": 5.1,
      "mm": 0.0
     },
@@ -108,7 +89,7 @@
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 4.0,
+     "t": 5.5,
      "mm": 0.0
     }
    ]
@@ -116,7 +97,7 @@
   {
    "date": "2026-12-26",
    "hi": 8.0,
-   "lo": 4.3,
+   "lo": 4.9,
    "mm": 3.5,
    "pop": 52,
    "ptype": "rain",
@@ -124,10 +105,10 @@
    "parts": [
     {
      "p": "natt",
-     "cond": "cloudy",
+     "cond": "fog",
      "ptype": null,
-     "sym": "cloudy",
-     "t": 7.0,
+     "sym": "fog",
+     "t": 5.7,
      "mm": 0.0
     },
     {
@@ -367,6 +348,49 @@
      "ptype": null,
      "sym": "fair",
      "t": -0.9,
+     "mm": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "hi": -0.4,
+   "lo": -2.8,
+   "mm": 0.0,
+   "pop": 26,
+   "ptype": null,
+   "cond": "clear",
+   "parts": [
+    {
+     "p": "natt",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "sym": "fair",
+     "t": -1.3,
+     "mm": 0.0
+    },
+    {
+     "p": "morgen",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "sym": "fair",
+     "t": -0.7,
+     "mm": 0.0
+    },
+    {
+     "p": "ettermiddag",
+     "cond": "clear",
+     "ptype": null,
+     "sym": "clearsky",
+     "t": -0.4,
+     "mm": 0.0
+    },
+    {
+     "p": "kveld",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "sym": "partlycloudy",
+     "t": -1.6,
      "mm": 0.0
     }
    ]
