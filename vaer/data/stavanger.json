@@ -1,19 +1,19 @@
 {
  "place": "Stavanger",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-24T22:34:49Z",
- "updated": "2026-12-25T00:02:43+01:00",
+ "modelUpdated": "2026-12-25T02:28:34Z",
+ "updated": "2026-12-25T04:12:15+01:00",
  "current": {
-  "temp": 7.6,
+  "temp": 7.8,
   "cond": "rain"
  },
  "days": [
   {
    "date": "2026-12-25",
-   "hi": 9.2,
-   "lo": 7.6,
-   "mm": 4.3,
-   "pop": 96,
+   "hi": 9.0,
+   "lo": 7.7,
+   "mm": 4.2,
+   "pop": 82,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
@@ -22,39 +22,39 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrain",
-     "t": 8.0,
-     "mm": 1.8
+     "t": 7.8,
+     "mm": 0.4
     },
     {
      "p": "morgen",
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrain",
-     "t": 8.6,
-     "mm": 0.0
+     "t": 8.1,
+     "mm": 0.8
     },
     {
      "p": "ettermiddag",
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 9.2,
-     "mm": 2.5
+     "t": 8.8,
+     "mm": 3.0
     },
     {
      "p": "kveld",
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 9.2,
+     "t": 9.0,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-26",
-   "hi": 9.6,
-   "lo": 6.7,
+   "hi": 9.7,
+   "lo": 6.4,
    "mm": 23.1,
    "pop": 100,
    "ptype": "rain",
@@ -65,7 +65,7 @@
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 9.2,
+     "t": 9.1,
      "mm": 0.0
     },
     {
@@ -73,7 +73,7 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "heavyrain",
-     "t": 9.4,
+     "t": 9.5,
      "mm": 12.0
     },
     {
@@ -81,7 +81,7 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 9.6,
+     "t": 9.7,
      "mm": 4.0
     },
     {
@@ -98,7 +98,7 @@
    "date": "2026-12-27",
    "hi": 9.0,
    "lo": 5.4,
-   "mm": 7.7,
+   "mm": 7.8,
    "pop": 78,
    "ptype": "rain",
    "cond": "rain",
@@ -108,8 +108,8 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrain",
-     "t": 6.9,
-     "mm": 0.0
+     "t": 6.6,
+     "mm": 0.1
     },
     {
      "p": "morgen",

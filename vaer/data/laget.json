@@ -1,19 +1,19 @@
 {
  "place": "Laget, Tvedestrand",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-24T22:35:28Z",
- "updated": "2026-12-25T00:02:48+01:00",
+ "modelUpdated": "2026-12-25T02:28:34Z",
+ "updated": "2026-12-25T04:12:21+01:00",
  "current": {
-  "temp": 4.3,
-  "cond": "cloudy"
+  "temp": 4.4,
+  "cond": "fog"
  },
  "days": [
   {
    "date": "2026-12-25",
-   "hi": 4.9,
-   "lo": 3.5,
+   "hi": 5.1,
+   "lo": 4.2,
    "mm": 0.0,
-   "pop": 46,
+   "pop": 36,
    "ptype": null,
    "cond": "fog",
    "parts": [
@@ -22,7 +22,7 @@
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 4.3,
+     "t": 4.4,
      "mm": 0.0
     },
     {
@@ -30,7 +30,7 @@
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 3.6,
+     "t": 4.8,
      "mm": 0.0
     },
     {
@@ -38,7 +38,7 @@
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 4.3,
+     "t": 4.8,
      "mm": 0.0
     },
     {
@@ -46,17 +46,17 @@
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 4.9,
+     "t": 5.1,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-26",
-   "hi": 8.9,
-   "lo": 4.4,
-   "mm": 2.6,
-   "pop": 87,
+   "hi": 9.1,
+   "lo": 5.1,
+   "mm": 2.5,
+   "pop": 94,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
@@ -65,7 +65,7 @@
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 6.1,
+     "t": 6.5,
      "mm": 0.0
     },
     {
@@ -73,7 +73,7 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrain",
-     "t": 7.2,
+     "t": 7.4,
      "mm": 0.3
     },
     {
@@ -81,7 +81,7 @@
      "cond": "fog",
      "ptype": null,
      "sym": "fog",
-     "t": 8.9,
+     "t": 9.1,
      "mm": 0.0
     },
     {
@@ -89,17 +89,17 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 8.4,
-     "mm": 2.3
+     "t": 8.9,
+     "mm": 2.2
     }
    ]
   },
   {
    "date": "2026-12-27",
-   "hi": 7.1,
+   "hi": 7.4,
    "lo": 3.0,
    "mm": 2.7,
-   "pop": 79,
+   "pop": 86,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
@@ -108,7 +108,7 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrain",
-     "t": 7.1,
+     "t": 7.4,
      "mm": 0.7
     },
     {
@@ -116,7 +116,7 @@
      "cond": "clear",
      "ptype": null,
      "sym": "clearsky",
-     "t": 4.7,
+     "t": 5.0,
      "mm": 0.0
     },
     {
