@@ -1,17 +1,17 @@
 {
  "place": "Holtardalen",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-25T22:28:35Z",
- "updated": "2026-12-26T00:01:36+01:00",
+ "modelUpdated": "2026-12-26T02:33:32Z",
+ "updated": "2026-12-26T04:06:29+01:00",
  "current": {
-  "temp": 0.6,
-  "cond": "sleet"
+  "temp": 1.6,
+  "cond": "fog"
  },
  "days": [
   {
    "date": "2026-12-26",
-   "hi": 3.8,
-   "lo": 0.2,
+   "hi": 3.6,
+   "lo": 0.0,
    "mm": 14.3,
    "pop": 100,
    "ptype": "rain",
@@ -19,9 +19,9 @@
    "parts": [
     {
      "p": "natt",
-     "cond": "fog",
-     "ptype": null,
-     "sym": "fog",
+     "cond": "rain",
+     "ptype": "rain",
+     "sym": "lightrain",
      "t": 2.0,
      "mm": 0.0
     },
@@ -30,7 +30,7 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 2.2,
+     "t": 2.1,
      "mm": 3.0
     },
     {
@@ -38,25 +38,25 @@
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 3.8,
-     "mm": 2.6
+     "t": 3.6,
+     "mm": 2.7
     },
     {
      "p": "kveld",
      "cond": "sleet",
      "ptype": "sleet",
      "sym": "heavysleet",
-     "t": 3.2,
-     "mm": 8.7
+     "t": 3.0,
+     "mm": 8.6
     }
    ]
   },
   {
    "date": "2026-12-27",
-   "hi": -0.4,
-   "lo": -4.6,
-   "mm": 2.1,
-   "pop": 76,
+   "hi": -0.8,
+   "lo": -4.7,
+   "mm": 1.8,
+   "pop": 92,
    "ptype": "snow",
    "cond": "snow",
    "parts": [
@@ -65,7 +65,7 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": -0.4,
+     "t": -0.8,
      "mm": 0.1
     },
     {
@@ -73,7 +73,7 @@
      "cond": "clear",
      "ptype": null,
      "sym": "clearsky",
-     "t": -3.8,
+     "t": -4.2,
      "mm": 0.0
     },
     {
@@ -81,16 +81,16 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": -2.7,
-     "mm": 0.1
+     "t": -3.0,
+     "mm": 0.0
     },
     {
      "p": "kveld",
      "cond": "snow",
      "ptype": "snow",
      "sym": "lightsnow",
-     "t": -2.3,
-     "mm": 1.9
+     "t": -2.6,
+     "mm": 1.7
     }
    ]
   },
@@ -98,8 +98,8 @@
    "date": "2026-12-28",
    "hi": 0.2,
    "lo": -3.6,
-   "mm": 0.2,
-   "pop": 40,
+   "mm": 0.3,
+   "pop": 64,
    "ptype": "snow",
    "cond": "partly_cloudy",
    "parts": [
@@ -108,8 +108,8 @@
      "cond": "snow",
      "ptype": "snow",
      "sym": "lightsnowshowers",
-     "t": -0.6,
-     "mm": 0.2
+     "t": -1.4,
+     "mm": 0.3
     },
     {
      "p": "morgen",
