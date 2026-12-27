@@ -1,55 +1,36 @@
 {
  "place": "Gulsviksetran",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-26T20:28:29Z",
- "updated": "2026-12-26T21:57:20+01:00",
+ "modelUpdated": "2026-12-27T00:30:26Z",
+ "updated": "2026-12-27T01:54:40+01:00",
  "current": {
-  "temp": 2.6,
-  "cond": "rain"
+  "temp": 1.8,
+  "cond": "sleet"
  },
  "days": [
   {
-   "date": "2026-12-26",
-   "hi": 2.6,
-   "lo": 2.2,
-   "mm": 3.6,
-   "pop": 100,
-   "ptype": "rain",
-   "cond": "rain",
-   "parts": [
-    {
-     "p": "kveld",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "rain",
-     "t": 2.6,
-     "mm": 3.6
-    }
-   ]
-  },
-  {
    "date": "2026-12-27",
-   "hi": 1.7,
+   "hi": 1.8,
    "lo": -2.9,
-   "mm": 1.0,
-   "pop": 97,
-   "ptype": "rain",
-   "cond": "rain",
+   "mm": 0.4,
+   "pop": 96,
+   "ptype": "sleet",
+   "cond": "clear",
    "parts": [
     {
      "p": "natt",
-     "cond": "sleet",
-     "ptype": "sleet",
-     "sym": "lightsleet",
-     "t": 1.7,
-     "mm": 1.0
+     "cond": "snow",
+     "ptype": "snow",
+     "sym": "lightsnow",
+     "t": 1.8,
+     "mm": 0.4
     },
     {
      "p": "morgen",
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "fair",
-     "t": -1.5,
+     "t": -0.8,
      "mm": 0.0
     },
     {
@@ -65,34 +46,34 @@
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
-     "t": -2.4,
+     "t": -2.5,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-28",
-   "hi": -0.2,
-   "lo": -2.7,
-   "mm": 0.9,
-   "pop": 76,
+   "hi": -0.1,
+   "lo": -2.6,
+   "mm": 0.5,
+   "pop": 69,
    "ptype": "snow",
-   "cond": "clear",
+   "cond": "partly_cloudy",
    "parts": [
     {
      "p": "natt",
      "cond": "snow",
      "ptype": "snow",
      "sym": "lightsnowshowers",
-     "t": -1.8,
-     "mm": 0.9
+     "t": -2.0,
+     "mm": 0.5
     },
     {
      "p": "morgen",
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "fair",
-     "t": -0.9,
+     "t": -1.2,
      "mm": 0.0
     },
     {
@@ -100,7 +81,7 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "fair",
-     "t": -0.2,
+     "t": -0.1,
      "mm": 0.0
     },
     {
@@ -108,14 +89,14 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "fair",
-     "t": -1.8,
+     "t": -1.9,
      "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-29",
-   "hi": -0.5,
+   "hi": -1.1,
    "lo": -6.4,
    "mm": 0.0,
    "pop": 8,
@@ -127,7 +108,7 @@
      "cond": "partly_cloudy",
      "ptype": null,
      "sym": "partlycloudy",
-     "t": -0.5,
+     "t": -2.4,
      "mm": 0.0
     },
     {
@@ -367,6 +348,49 @@
      "ptype": null,
      "sym": "fair",
      "t": -9.9,
+     "mm": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hi": -6.9,
+   "lo": -12.3,
+   "mm": 0.0,
+   "pop": 14,
+   "ptype": null,
+   "cond": "partly_cloudy",
+   "parts": [
+    {
+     "p": "natt",
+     "cond": "cloudy",
+     "ptype": null,
+     "sym": "cloudy",
+     "t": -6.9,
+     "mm": 0.0
+    },
+    {
+     "p": "morgen",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "sym": "fair",
+     "t": -7.6,
+     "mm": 0.0
+    },
+    {
+     "p": "ettermiddag",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "sym": "fair",
+     "t": -9.9,
+     "mm": 0.0
+    },
+    {
+     "p": "kveld",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "sym": "partlycloudy",
+     "t": -9.4,
      "mm": 0.0
     }
    ]
