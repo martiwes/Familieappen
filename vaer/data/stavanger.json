@@ -1,59 +1,32 @@
 {
  "place": "Stavanger",
  "source": "Yr (MET Norway)",
- "modelUpdated": "2026-12-27T20:33:18Z",
- "updated": "2026-12-27T21:44:17+01:00",
+ "modelUpdated": "2026-12-28T00:35:51Z",
+ "updated": "2026-12-28T02:18:50+01:00",
  "current": {
-  "temp": 5.5,
-  "cond": "rain"
+  "temp": 7.4,
+  "cond": "cloudy"
  },
  "days": [
   {
-   "date": "2026-12-27",
-   "hi": 5.5,
-   "lo": 4.5,
-   "mm": 3.9,
-   "pop": 100,
-   "ptype": "rain",
-   "cond": "rain",
-   "parts": [
-    {
-     "p": "kveld",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "rain",
-     "t": 5.5,
-     "mm": 3.9
-    }
-   ]
-  },
-  {
    "date": "2026-12-28",
-   "hi": 8.0,
-   "lo": 6.6,
-   "mm": 1.1,
-   "pop": 55,
+   "hi": 7.7,
+   "lo": 6.7,
+   "mm": 0.6,
+   "pop": 61,
    "ptype": "rain",
-   "cond": "rain",
+   "cond": "cloudy",
    "parts": [
     {
      "p": "natt",
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrain",
-     "t": 8.0,
-     "mm": 0.2
+     "t": 7.4,
+     "mm": 0.6
     },
     {
      "p": "morgen",
-     "cond": "rain",
-     "ptype": "rain",
-     "sym": "lightrain",
-     "t": 7.7,
-     "mm": 0.0
-    },
-    {
-     "p": "ettermiddag",
      "cond": "cloudy",
      "ptype": null,
      "sym": "cloudy",
@@ -61,21 +34,29 @@
      "mm": 0.0
     },
     {
+     "p": "ettermiddag",
+     "cond": "partly_cloudy",
+     "ptype": null,
+     "sym": "partlycloudy",
+     "t": 7.6,
+     "mm": 0.0
+    },
+    {
      "p": "kveld",
      "cond": "rain",
      "ptype": "rain",
-     "sym": "rainshowers",
-     "t": 7.1,
-     "mm": 0.9
+     "sym": "lightrainshowers",
+     "t": 7.2,
+     "mm": 0.0
     }
    ]
   },
   {
    "date": "2026-12-29",
-   "hi": 6.7,
-   "lo": 4.8,
-   "mm": 9.0,
-   "pop": 71,
+   "hi": 7.0,
+   "lo": 4.9,
+   "mm": 8.0,
+   "pop": 66,
    "ptype": "rain",
    "cond": "rain",
    "parts": [
@@ -83,41 +64,41 @@
      "p": "natt",
      "cond": "rain",
      "ptype": "rain",
-     "sym": "rain",
-     "t": 6.7,
-     "mm": 2.6
+     "sym": "lightrain",
+     "t": 7.0,
+     "mm": 1.0
     },
     {
      "p": "morgen",
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 6.4,
-     "mm": 1.8
+     "t": 6.2,
+     "mm": 2.8
     },
     {
      "p": "ettermiddag",
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 6.0,
-     "mm": 3.2
+     "t": 5.7,
+     "mm": 2.7
     },
     {
      "p": "kveld",
      "cond": "rain",
      "ptype": "rain",
      "sym": "lightrainshowers",
-     "t": 5.5,
-     "mm": 1.4
+     "t": 5.7,
+     "mm": 1.5
     }
    ]
   },
   {
    "date": "2026-12-30",
-   "hi": 5.1,
+   "hi": 5.6,
    "lo": 2.4,
-   "mm": 8.7,
+   "mm": 8.4,
    "pop": 74,
    "ptype": "rain",
    "cond": "rain",
@@ -126,17 +107,17 @@
      "p": "natt",
      "cond": "rain",
      "ptype": "rain",
-     "sym": "rainshowers",
-     "t": 5.1,
-     "mm": 2.6
+     "sym": "lightrainshowers",
+     "t": 5.6,
+     "mm": 0.4
     },
     {
      "p": "morgen",
      "cond": "rain",
      "ptype": "rain",
      "sym": "rain",
-     "t": 5.0,
-     "mm": 3.4
+     "t": 5.2,
+     "mm": 5.3
     },
     {
      "p": "ettermiddag",
@@ -368,6 +349,49 @@
      "sym": "partlycloudy",
      "t": 1.3,
      "mm": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hi": 3.3,
+   "lo": 1.3,
+   "mm": 4.5,
+   "pop": 50,
+   "ptype": "rain",
+   "cond": "rain",
+   "parts": [
+    {
+     "p": "natt",
+     "cond": "cloudy",
+     "ptype": null,
+     "sym": "cloudy",
+     "t": 2.4,
+     "mm": 0.0
+    },
+    {
+     "p": "morgen",
+     "cond": "cloudy",
+     "ptype": null,
+     "sym": "cloudy",
+     "t": 3.1,
+     "mm": 0.0
+    },
+    {
+     "p": "ettermiddag",
+     "cond": "rain",
+     "ptype": "rain",
+     "sym": "lightrain",
+     "t": 3.3,
+     "mm": 2.2
+    },
+    {
+     "p": "kveld",
+     "cond": "rain",
+     "ptype": "rain",
+     "sym": "rain",
+     "t": 3.3,
+     "mm": 2.3
     }
    ]
   }
